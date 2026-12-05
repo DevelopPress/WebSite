@@ -1,51 +1,98 @@
+/* ============================================================
+   开发社区 — 自定义配色方案
+   基于社区 Logo 的粉紫渐变色调
+   ============================================================ */
+
 :root {
-  /** Brand Colors / 主题颜色 */
+  /* ---- 品牌主色（粉紫系） ---- */
+  --vp-c-brand-1: #a855f7;
+  --vp-c-brand-2: #c084fc;
+  --vp-c-brand-3: #d8b4fe;
+  --vp-c-brand-soft: rgba(168, 85, 247, 0.12);
+  --vp-c-purple-1: #c084fc;
 
-  /*
-  --vp-c-brand-1: #5086a1;
-  --vp-c-brand-2: #6aa1b7;
-  --vp-c-brand-3: #8cccd5;
-  --vp-c-brand-soft: rgba(131, 208, 218, 0.314);
-  */
+  /* ---- 背景色（亮色） ---- */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #faf5ff;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #faf5ff;
 
-  /** Background Colors / 背景颜色 */
+  /* ---- 文字颜色 ---- */
+  --vp-c-text-1: rgba(30, 27, 75, 0.92);
+  --vp-c-text-2: rgba(30, 27, 75, 0.68);
+  --vp-c-text-3: rgba(30, 27, 75, 0.45);
 
-  /*
-  --vp-c-bg: #fff;
-  --vp-c-bg-alt: #f6f6f7;
-  --vp-c-bg-elv: #fff;
-  --vp-c-bg-soft: #f6f6f7;
-  */
+  /* ---- 分割线 ---- */
+  --vp-c-divider: rgba(168, 85, 247, 0.12);
 
-  /** Text Colors / 文本颜色 */
+  /* ---- 代码块 ---- */
+  --vp-code-block-bg: #faf5ff;
 
-  /*
-  --vp-c-text-1: rgba(60, 60, 67);
-  --vp-c-text-2: rgba(60, 60, 67, 0.78);
-  --vp-c-text-3: rgba(60, 60, 67, 0.56);
-  */
+  /* ---- 导航栏 ---- */
+  --vp-nav-bg-color: rgba(255, 255, 255, 0.85);
+
+  /* ---- Hero 名称渐变（粉→紫→粉） ---- */
+  --vp-bg-home-hero-name: linear-gradient(
+    135deg,
+    #ec4899 0%,
+    #a855f7 40%,
+    #c084fc 70%,
+    #f472b6 100%
+  );
+
+  /* ---- Hero tagline / text ---- */
+  --vp-c-home-hero-tagline: rgba(30, 27, 75, 0.6);
+  --vp-c-home-hero-text: rgba(30, 27, 75, 0.55);
+
+  /* ---- 按钮 brand 渐变 ---- */
+  --vp-button-brand-bg: linear-gradient(135deg, #a855f7, #ec4899);
+  --vp-button-brand-hover-bg: linear-gradient(135deg, #9333ea, #db2777);
+  --vp-button-brand-active-bg: linear-gradient(135deg, #7e22ce, #be185d);
 }
 
-/** Dark Mode / 深色模式 */
+/* Feature 卡片 hover */
+.vp-home-features .item:hover {
+  border-color: rgba(168, 85, 247, 0.3);
+  box-shadow: 0 4px 20px rgba(168, 85, 247, 0.08);
+}
 
-[data-theme="dark"] {
-  /*
-  --vp-c-brand-1: #8cccd5;
-  --vp-c-brand-2: #6aa1b7;
-  --vp-c-brand-3: #5086a1;
-  --vp-c-brand-soft: rgba(131, 208, 218, 0.314);
-  */
+/* 导航栏底部细线 */
+.vp-navbar {
+  border-bottom: 1px solid rgba(168, 85, 247, 0.08);
+}
 
-  /*
-  --vp-c-bg: #1b1b1f;
-  --vp-c-bg-alt: #161618;
-  --vp-c-bg-elv: #202127;
-  --vp-c-bg-soft: #202127;
-  */
+/* 侧边栏当前项 */
+.vp-sidebar-item.active {
+  border-left-color: #a855f7;
+}
 
-  /*
-  --vp-c-text-1: rgba(255, 255, 245, 0.86);
-  --vp-c-text-2: rgba(235, 235, 245, 0.6);
-  --vp-c-text-3: rgba(235, 235, 245, 0.38);
-  */
+/* 正文链接 */
+.content-container a {
+  color: #a855f7;
+  text-decoration-color: rgba(168, 85, 247, 0.3);
+}
+.content-container a:hover {
+  text-decoration-color: #a855f7;
+}
+
+/* 博客标签选中态 */
+.vp-blog-tags .tag.active {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: #fff;
+}
+
+/* 文章标题渐变 */
+.vp-doc h1 {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.25);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.4);
 }

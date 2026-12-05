@@ -9,7 +9,15 @@ import collections from './collections'
 import navbar from './navbar'
 
 export default defineThemeConfig({
-  // 导航栏 Logo（位于 public 目录，主题会自动处理 base 路径）
+  // 禁用深色模式切换按钮，默认亮色
+  appearance: false,
+
+  // 自定义页脚，去掉默认的 "Powered by VuePress & Plume"
+  footer: {
+    message: '开发社区 © 2026 · 汇聚开发者的力量',
+  },
+
+  // 导航栏 Logo
   logo: '/logo.png',
   logoDark: '/logo.png',
 
