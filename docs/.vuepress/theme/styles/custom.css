@@ -1,6 +1,6 @@
 /* ============================================================
-   开发社区 — 自定义配色
-   蓝紫主调，呼应 Logo 的代码蓝 + 齿轮紫
+   开发社区 — 配色方案
+   纯白底色 + 蓝紫主色，干净通透
    ============================================================ */
 
 :root {
@@ -8,50 +8,51 @@
   --vp-c-brand-1: #6366f1;
   --vp-c-brand-2: #818cf8;
   --vp-c-brand-3: #a5b4fc;
-  --vp-c-brand-soft: rgba(99, 102, 241, 0.1);
+  --vp-c-brand-soft: rgba(99, 102, 241, 0.08);
   --vp-c-purple-1: #818cf8;
 
-  /* 背景 */
+  /* 背景 — 全部纯白 */
   --vp-c-bg: #ffffff;
-  --vp-c-bg-alt: #f8faff;
+  --vp-c-bg-alt: #ffffff;
   --vp-c-bg-elv: #ffffff;
-  --vp-c-bg-soft: #f1f5ff;
+  --vp-c-bg-soft: #f8fafc;
 
-  /* 文字 */
-  --vp-c-text-1: #1e293b;
-  --vp-c-text-2: #475569;
-  --vp-c-text-3: #94a3b8;
+  /* 文字 — 深色高对比 */
+  --vp-c-text-1: #0f172a;
+  --vp-c-text-2: #334155;
+  --vp-c-text-3: #64748b;
 
   /* 分割线 */
   --vp-c-divider: #e2e8f0;
 
   /* 代码块 */
-  --vp-code-block-bg: #f8faff;
+  --vp-code-block-bg: #f8fafc;
 
-  /* 导航栏 */
-  --vp-nav-bg-color: rgba(255, 255, 255, 0.9);
+  /* 导航栏 — 纯白不透明 */
+  --vp-nav-bg-color: #ffffff;
 
   /* Hero 名称渐变 — 蓝→紫 */
-  --vp-bg-home-hero-name: linear-gradient(
-    120deg,
-    #3b82f6 0%,
-    #6366f1 50%,
-    #a78bfa 100%
-  );
-
-  /* Hero tagline / text */
+  --vp-bg-home-hero-name: linear-gradient(120deg, #3b82f6 0%, #6366f1 50%, #a78bfa 100%);
   --vp-c-home-hero-tagline: #64748b;
   --vp-c-home-hero-text: #94a3b8;
 
-  /* 按钮 — 纯色，不花哨 */
+  /* 按钮 */
   --vp-button-brand-bg: #6366f1;
   --vp-button-brand-hover-bg: #4f46e5;
   --vp-button-brand-active-bg: #4338ca;
+  --vp-button-alt-bg: #f1f5f9;
+  --vp-button-alt-text: #334155;
+  --vp-button-alt-hover-bg: #e2e8f0;
 }
 
-/* Feature 卡片 hover */
+/* Feature 卡片 — 白底 + 浅灰边框 */
+.vp-home-features .item {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
 .vp-home-features .item:hover {
-  border-color: rgba(99, 102, 241, 0.2);
+  border-color: #c7d2fe;
   box-shadow: 0 2px 12px rgba(99, 102, 241, 0.06);
 }
 
@@ -82,7 +83,7 @@
 
 /* 文章标题 */
 .vp-doc h1 {
-  color: #1e293b;
+  color: #0f172a;
 }
 
 /* 滚动条 */

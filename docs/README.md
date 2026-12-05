@@ -5,8 +5,6 @@ config:
   -
     type: hero
     full: true
-    forceDark: true
-    effect: lightning
     hero:
       name: 开发社区
       tagline: Developer Community
